@@ -19,7 +19,7 @@
     justify-content: center; 
     border: 2px solid black; 
     border-radius: 10px; 
-    margin-left: 550px;
+    margin-left: 500px;
 }
 
 .cards-container{
@@ -27,7 +27,7 @@
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 30px;
     max-width: 900px;
-    margin-left: 550px;
+    margin-left: 500px;
 }
 
 .Cards{
